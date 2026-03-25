@@ -1,0 +1,5 @@
+{
+  "name": "Eye Guardian",
+  "description": "A camera-based eye tracking application that detects if your eyes are open or closed and plays an alert sound when closed.",
+  "requestFramePermissions": ["camera"]
+}
